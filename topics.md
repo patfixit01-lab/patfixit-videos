@@ -1,7 +1,6 @@
 # Patfixit topics
 
 ## Up next
-- [ ] Phone storage full? Free up space without deleting photos
 - [ ] Laptop running slow? 7 free fixes before you buy a new one
 - [ ] Spot a scam text or email in 10 seconds
 - [ ] Set up two-factor sign-in on your main accounts (and why)
@@ -18,5 +17,6 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Phone Storage Full? 7 Fixes Without Deleting Photos (2026-12-13)
 - [x] Slow Wi-Fi? 1 Test Before You Pay for an Upgrade (2026-12-13)
 - [x] Phone Battery Dying Fast? Check 1 Screen Before You Buy (2026-12-13)
