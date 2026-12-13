@@ -7,7 +7,7 @@ Nothing is posted until the owner taps Publish on Telegram; the Zapier flow hand
 ## 0. Set up the workspace
 
 ```bash
-git clone https://github.com/patfixit01-lab/patfixit-videos /home/claude/patfixit-videos   # if not already there
+git clone --depth 1 https://github.com/patfixit01-lab/patfixit-videos /home/claude/patfixit-videos   # if not already there; shallow keeps it fast
 pip install --break-system-packages -q kokoro-onnx soundfile cairocffi
 mkdir -p /home/claude/voices/kokoro && cd /home/claude/voices/kokoro
 for f in kokoro-v1.0.onnx voices-v1.0.bin; do [ -s $f ] || curl -sSL -o $f https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/$f; done
@@ -64,7 +64,7 @@ python3 -W ignore reel.py Patfixit-<Slug>-reel.mp4
 - Description: 1–2 sentence summary, "Chapters" using mix.py's start times (first 0:00, every
   chapter at least 10 seconds; merge short ones), a one-line comment question, 3 hashtags incl. #patfixit.
 - Write `videos/Patfixit-<Slug>.json`:
-  `{"title", "description", "tags": [8 tags], "reel_caption": "<= 2,200 chars, hashtags at the end"}`
+  `{"title", "description", "tags": [8 tags], "reel_caption": "<= 2,200 chars, hashtags at the end", "made": "<today, YYYY-MM-DD>"}`
 
 ## 6. Hand off
 
@@ -72,6 +72,7 @@ python3 -W ignore reel.py Patfixit-<Slug>-reel.mp4
 cd /home/claude/patfixit-videos
 cp $P/Patfixit-<Slug>.mp4 $P/Patfixit-<Slug>-reel.mp4 $P/Patfixit-<Slug>-thumbnail.png videos/
 # also update topics.md: tick the topic and move it under Done with today's date
+python3 pipeline/cleanup.py   # removes video files made more than 21 days ago (keeps the .json)
 git add -A && git commit -m "Add <Slug> video" && git -c push.negotiate=true push
 ```
 Then, with the Zapier tools, run Google Drive "Upload File" (`google_drive_upload_file`) with:
