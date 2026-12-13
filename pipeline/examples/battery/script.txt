@@ -1,0 +1,13 @@
+Before you pay for a new phone, open one screen on the one you have. What it shows might save you hundreds.
+In the next two minutes, you'll find out what is really draining your battery, then fix it in order, free fixes first.
+The screen. Open Settings, then Battery. Your phone lists which apps used the most power. Look for anything near the top that you barely opened.
+Fix one: the display. It is usually the biggest drain. Turn on auto brightness, and set the screen to lock after thirty seconds.
+Fix two: background activity. Apps refresh and download even when you are not using them. Turn off background refresh for apps that don't need it.
+Fix three: location. Check which apps can see your location all the time, and change them to only while using the app.
+Fix four: weak signal. When your signal is bad, your phone works harder to stay connected. Where coverage is poor, use Wi-Fi.
+Fix five: notifications. Every alert lights up the screen. Turn off notifications from apps you never act on.
+Fix six: updates. Install the latest system and app updates. They often include battery fixes.
+Fix seven: heat. Heat wears batteries out faster. Don't leave your phone in a hot car, and take off thick cases while fast charging.
+Last, check battery health. In the battery settings, look for battery health. If it says the battery needs service, a new battery costs far less than a new phone.
+So: check the battery screen first. Then the display, background, location, signal, notifications, updates, and heat. And only then think about buying.
+Tell me in the comments which app was at the top of your list.

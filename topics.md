@@ -1,0 +1,22 @@
+# Patfixit topics
+
+## Up next
+- [ ] Phone storage full? Free up space without deleting photos
+- [ ] Laptop running slow? 7 free fixes before you buy a new one
+- [ ] Spot a scam text or email in 10 seconds
+- [ ] Set up two-factor sign-in on your main accounts (and why)
+- [ ] Bluetooth won't connect? Fixes in the right order
+- [ ] 5 free AI tools that actually save time (verify each is current and free first)
+- [ ] Phone overheating? Causes and fixes
+- [ ] Back up your phone properly (cloud vs computer)
+- [ ] Printer says offline? Fixes in the right order
+- [ ] Speed up an old Windows PC with built-in tools
+- [ ] Clean up a cluttered email inbox fast
+- [ ] Hidden phone features most people never use (verify for current iOS/Android first)
+- [ ] Make your passwords safer with a password manager
+- [ ] Wi-Fi keeps disconnecting? What to check
+- [ ] Charge your phone the right way (myths vs facts)
+
+## Done
+- [x] Slow Wi-Fi? 1 Test Before You Pay for an Upgrade (2026-12-13)
+- [x] Phone Battery Dying Fast? Check 1 Screen Before You Buy (2026-12-13)

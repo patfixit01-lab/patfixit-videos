@@ -1,0 +1,14 @@
+Why is your Wi-Fi fast in one room and dead in another? It is almost never the reason you think.
+In the next few minutes, you will run one free test that tells you if the problem is your Wi-Fi or your internet plan, and then fix it in the right order, cheapest first.
+The test. Open a speed test, like speedtest dot net or fast dot com. Run it standing right next to your router. Then run it again in the room where Wi-Fi is bad.
+If both numbers are slow, the problem is your internet line or your plan. Call your provider, and you can skip the rest of this video.
+If it is fast by the router and slow in the other room, your plan is fine. The problem is the Wi-Fi signal getting to you. That is what we fix now.
+Fix one: restart it properly. Unplug the router and the modem, wait thirty seconds, then plug the modem in first and the router after. It is boring, but it clears a lot of problems.
+Fix two: move the router. Wi-Fi spreads out from the router, so put it up high, in the middle of your home, out in the open. Not on the floor, not in a cabinet, and not behind the TV.
+Fix three: keep it away from signal killers. Thick walls, mirrors, fish tanks, and microwaves all get in the way.
+Fix four: pick the right band. Most routers have two. Five gigahertz is faster but does not travel as far. Two point four gigahertz is slower but goes through walls better. Close to the router, use five. Far away, try two point four.
+Fix five: check what is using your Wi-Fi. A game download, a cloud backup, or a camera uploading video can slow everyone else down. Your router's app shows every device that is connected.
+Fix six: update the router. Open its app or settings page and install any firmware update. It is free and takes a few minutes.
+Fix seven: if your home is big or has a lot of walls, one router may not reach everywhere. That is when a mesh system makes sense, and only after you have tried everything else.
+So: test first, by the router and in the bad room. Then restart, move, clear the way, switch bands, check devices, update, and only then buy.
+Tell me in the comments which fix worked for you, and I will make a video on the one that didn't.
