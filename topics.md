@@ -17,6 +17,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] 3 Secret iPhone Keyboard Buttons You're Not Using (Short, 2026-12-14)
 - [x] Phone Storage Full? 7 Fixes Without Deleting Photos (2026-12-13)
 - [x] Slow Wi-Fi? 1 Test Before You Pay for an Upgrade (2026-12-13)
 - [x] Phone Battery Dying Fast? Check 1 Screen Before You Buy (2026-12-13)
