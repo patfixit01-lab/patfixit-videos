@@ -1,7 +1,6 @@
 # Patfixit topics
 
 ## Up next
-- [ ] Laptop running slow? 7 free fixes before you buy a new one
 - [ ] Spot a scam text or email in 10 seconds
 - [ ] Set up two-factor sign-in on your main accounts (and why)
 - [ ] Bluetooth won't connect? Fixes in the right order
@@ -17,6 +16,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Laptop Running Slow? 7 Free Fixes Before You Buy New (2026-12-14)
 - [x] 3 Secret iPhone Keyboard Buttons You're Not Using (Short, 2026-12-14)
 - [x] Phone Storage Full? 7 Fixes Without Deleting Photos (2026-12-13)
 - [x] Slow Wi-Fi? 1 Test Before You Pay for an Upgrade (2026-12-13)
