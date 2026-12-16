@@ -1,7 +1,6 @@
 # Patfixit topics
 
 ## Up next
-- [ ] Spot a scam text or email in 10 seconds
 - [ ] Set up two-factor sign-in on your main accounts (and why)
 - [ ] Bluetooth won't connect? Fixes in the right order
 - [ ] 5 free AI tools that actually save time (verify each is current and free first)
@@ -16,6 +15,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Spot a Scam Text or Email in 10 Seconds: 6 Checks (2026-12-16)
 - [x] Laptop Running Slow? 7 Free Fixes Before You Buy New (2026-12-14)
 - [x] 3 Secret iPhone Keyboard Buttons You're Not Using (Short, 2026-12-14)
 - [x] Phone Storage Full? 7 Fixes Without Deleting Photos (2026-12-13)
