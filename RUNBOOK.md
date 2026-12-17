@@ -48,7 +48,10 @@ phones, settings panels with toggles, checklists, icons, before/after. No logos,
 people or copied artwork. Before rendering, draw 4–6 frames with `scenes.render(i, caption, png)` and
 LOOK at them (Read the PNGs); fix overlaps or text running off the frame.
 
-## 4. Build the Reel (Instagram, vertical)
+## 4. Build the Reel (Instagram and TikTok, vertical)
+
+Read `TIKTOK.md` first. Make an animated vertical video its way, starting from
+`pipeline/examples/tiktok-backtap/make.py`, 15-30 seconds. Only if that fails, use the simpler method below.
 
 Write `reel.json`: a list of `[scene_index, "spoken line"]`, 25–45 seconds total: a punchy hook,
 the fixes in quick fragments, and end with `[-1, "Full video on YouTube. Search Patfixit."]`.
@@ -64,7 +67,7 @@ python3 -W ignore reel.py Patfixit-<Slug>-reel.mp4
 - Description: 1–2 sentence summary, "Chapters" using mix.py's start times (first 0:00, every
   chapter at least 10 seconds; merge short ones), a one-line comment question, 3 hashtags incl. #patfixit.
 - Write `videos/Patfixit-<Slug>.json`:
-  `{"title", "description", "tags": [8 tags], "reel_caption": "<= 2,200 chars, hashtags at the end", "made": "<today, YYYY-MM-DD>"}`
+  `{"title", "description", "tags": [8 tags], "reel_caption": "<= 2,200 chars, hashtags at the end", "tiktok_caption": "see TIKTOK.md", "made": "<today, YYYY-MM-DD>"}`
 
 ## 6. Hand off
 
