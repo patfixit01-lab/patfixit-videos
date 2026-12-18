@@ -20,6 +20,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Was Your Email Leaked? 1 Free Check Before You Tap That Text (trending: DoorDash breach, 2026-12-17)
 - [x] New Phone for Christmas? Do These 3 Things First (Short, 2026-12-17)
 - [x] Your iPhone Has a Hidden Button on the Back (TikTok only, 2026-12-16)
 - [x] Spot a Scam Text or Email in 10 Seconds: 6 Checks (2026-12-16)
