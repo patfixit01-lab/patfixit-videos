@@ -3,7 +3,6 @@
 ## Up next
 - [ ] Guests want your Wi-Fi? Share it without reading out the password (holiday; verify iPhone and Android steps)
 - [ ] A scammer can copy a relative's voice: set a family safe word (holiday; cite current FBI/FTC advice)
-- [ ] Got a new phone? Do these things first (for Christmas week)
 - [ ] Before you sell or give away your old phone (for the week after Christmas)
 - [ ] Your iPhone can read laundry labels (verify Visual Look Up on Apple's site first)
 - [ ] Stop a thief using your locked phone: the lock-screen setting to turn off (verify path)
@@ -21,7 +20,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
-- [x] Fake Delivery Text? 3 Red Flags Before You Tap (Short, 2026-12-17)
+- [x] New Phone for Christmas? Do These 3 Things First (Short, 2026-12-17)
 - [x] Your iPhone Has a Hidden Button on the Back (TikTok only, 2026-12-16)
 - [x] Spot a Scam Text or Email in 10 Seconds: 6 Checks (2026-12-16)
 - [x] Laptop Running Slow? 7 Free Fixes Before You Buy New (2026-12-14)
