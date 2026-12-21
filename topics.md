@@ -1,7 +1,6 @@
 # Patfixit topics
 
 ## Up next
-- [ ] Guests want your Wi-Fi? Share it without reading out the password (holiday; verify iPhone and Android steps)
 - [ ] Before you sell or give away your old phone (for the week after Christmas)
 - [ ] Your iPhone can read laundry labels (verify Visual Look Up on Apple's site first)
 - [ ] Stop a thief using your locked phone: the lock-screen setting to turn off (verify path)
@@ -19,6 +18,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Share Wi-Fi With Guests in 1 Tap (iPhone & Android) (2026-12-21)
 - [x] AI Voice Scam Calls: Set 1 Family Safe Word in 2 Minutes (2026-12-18)
 - [x] Was Your Email Leaked? 1 Free Check Before You Tap That Text (trending: DoorDash breach, 2026-12-17)
 - [x] New Phone for Christmas? Do These 3 Things First (Short, 2026-12-17)
