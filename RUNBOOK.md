@@ -16,7 +16,13 @@ Font: Inter (`fc-list | grep -i inter`); ffmpeg must be installed.
 
 ## 1. Pick the topic
 
-Read `topics.md`. Take the first unchecked topic under "Up next" (or write a new one in the same
+Read `topics.md`. **Before picking, build the "already covered" list** and never pick anything on it:
+- every title in `videos/*.json` (YouTube, Shorts, Reels and TikTok-only videos all count),
+- every title already on the channel: Zapier `youtube_find_channel` gives the uploads playlist, then
+  `youtube_make_api_get_request` GET `https://www.googleapis.com/youtube/v3/playlistItems?part=snippet&playlistId=<uploads id>&maxResults=50`,
+- everything under "Done" in `topics.md`.
+Prefer a topic that is trending THIS WEEK (search current tech news, scam warnings from FBI/FTC, big updates)
+over an evergreen one, as long as you can verify it. Then take the first unchecked topic under "Up next" (or write a new one in the same
 spirit if the list is empty: a practical tech fix, AI/automation how-to, honest gadget/app review, or
 tips & hidden features). Never repeat a topic under "Done". Avoid anything that depends on facts newer
 than you can verify; if it names a current product version, feature or price, look it up first and

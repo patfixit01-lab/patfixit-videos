@@ -18,7 +18,8 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
-- [x] Share Wi-Fi With Guests in 1 Tap (iPhone & Android) (2026-12-21)
+- [x] Recovery Scam Warning: 6 Red Flags Before You Pay a Fee (trending: FBI warning, 2026-12-21)
+- [x] Share Wi-Fi With Guests in 1 Tap (made 2026-12-21, NOT published: duplicate of the 2026-12-17 TikTok)
 - [x] AI Voice Scam Calls: Set 1 Family Safe Word in 2 Minutes (2026-12-18)
 - [x] Was Your Email Leaked? 1 Free Check Before You Tap That Text (trending: DoorDash breach, 2026-12-17)
 - [x] New Phone for Christmas? Do These 3 Things First (Short, 2026-12-17)
