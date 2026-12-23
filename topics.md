@@ -1,7 +1,6 @@
 # Patfixit topics
 
 ## Up next
-- [ ] Before you sell or give away your old phone (for the week after Christmas)
 - [ ] Your iPhone can read laundry labels (verify Visual Look Up on Apple's site first)
 - [ ] Stop a thief using your locked phone: the lock-screen setting to turn off (verify path)
 - [ ] Set up two-factor sign-in on your main accounts (and why)
@@ -18,6 +17,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Selling Your Old Phone? Do These 6 Steps First (2026-12-23)
 - [x] Recovery Scam Warning: 6 Red Flags Before You Pay a Fee (trending: FBI warning, 2026-12-21)
 - [x] Share Wi-Fi With Guests in 1 Tap (made 2026-12-21, NOT published: duplicate of the 2026-12-17 TikTok)
 - [x] AI Voice Scam Calls: Set 1 Family Safe Word in 2 Minutes (2026-12-18)
