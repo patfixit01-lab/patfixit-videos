@@ -17,6 +17,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Fake Government Caller? 5 Signs Before You Send Cash (trending: FTC impostor alert, 2026-12-25)
 - [x] Selling Your Old Phone? Do These 6 Steps First (2026-12-23)
 - [x] Recovery Scam Warning: 6 Red Flags Before You Pay a Fee (trending: FBI warning, 2026-12-21)
 - [x] Share Wi-Fi With Guests in 1 Tap (made 2026-12-21, NOT published: duplicate of the 2026-12-17 TikTok)
