@@ -17,6 +17,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Got a Gift Card? 5 Checks Before Thieves Drain It (trending: FTC gift card scam losses, 2026-12-28)
 - [x] Fake Government Caller? 5 Signs Before You Send Cash (trending: FTC impostor alert, 2026-12-25)
 - [x] Selling Your Old Phone? Do These 6 Steps First (2026-12-23)
 - [x] Recovery Scam Warning: 6 Red Flags Before You Pay a Fee (trending: FBI warning, 2026-12-21)
