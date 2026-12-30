@@ -1,7 +1,6 @@
 # Patfixit topics
 
 ## Up next
-- [ ] Your iPhone can read laundry labels (verify Visual Look Up on Apple's site first)
 - [ ] Stop a thief using your locked phone: the lock-screen setting to turn off (verify path)
 - [ ] Set up two-factor sign-in on your main accounts (and why)
 - [ ] Bluetooth won't connect? Fixes in the right order
@@ -17,6 +16,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] iPhone Laundry Symbols? Read the Tag in 3 Taps (verified: Apple iOS 17 features list, 2026-12-30)
 - [x] Got a Gift Card? 5 Checks Before Thieves Drain It (trending: FTC gift card scam losses, 2026-12-28)
 - [x] Fake Government Caller? 5 Signs Before You Send Cash (trending: FTC impostor alert, 2026-12-25)
 - [x] Selling Your Old Phone? Do These 6 Steps First (2026-12-23)
