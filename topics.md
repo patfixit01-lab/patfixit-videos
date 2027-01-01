@@ -1,7 +1,6 @@
 # Patfixit topics
 
 ## Up next
-- [ ] Stop a thief using your locked phone: the lock-screen setting to turn off (verify path)
 - [ ] Set up two-factor sign-in on your main accounts (and why)
 - [ ] Bluetooth won't connect? Fixes in the right order
 - [ ] 5 free AI tools that actually save time (verify each is current and free first)
@@ -16,6 +15,7 @@
 - [ ] Charge your phone the right way (myths vs facts)
 
 ## Done
+- [x] Locked Phone Stolen? Change These 2 Settings First (verified: Apple Lock Screen + Stolen Device Protection guides, Google theft protection help, 2027-01-01)
 - [x] iPhone Laundry Symbols? Read the Tag in 3 Taps (verified: Apple iOS 17 features list, 2026-12-30)
 - [x] Got a Gift Card? 5 Checks Before Thieves Drain It (trending: FTC gift card scam losses, 2026-12-28)
 - [x] Fake Government Caller? 5 Signs Before You Send Cash (trending: FTC impostor alert, 2026-12-25)
